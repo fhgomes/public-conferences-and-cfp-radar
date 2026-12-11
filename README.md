@@ -8,6 +8,18 @@
 An open dataset of tech conferences and their Calls for Papers: dates, places, links, CFP windows and sources. It is exported
 daily from the cfp-radar platform and is open to corrections: every event is one YAML file in `events/`.
 
+## 🔭 Use the radar: https://apps.fhgomes.com/cfp-radar/
+
+This repository is the open data behind **[CFP Radar](https://apps.fhgomes.com/cfp-radar/)**, a free site where you can:
+
+- search and filter conferences by topic, country, date and modality, in English or Portuguese;
+- see which Calls for Papers are open and how many days are left;
+- get e-mail or Discord alerts before a CFP closes, and keep favourite lists;
+- add the deadlines to your calendar (ICS) or feed reader (RSS), or query them from an AI assistant through the public MCP server.
+
+Running an event? [Promote it on the radar](https://apps.fhgomes.com/cfp-radar/support#promote). Like the project?
+[Support it](https://apps.fhgomes.com/cfp-radar/support#donate).
+
 ## How to cite
 
 > Public Conferences and Call for Papers Radar — curated by Fernando Gomes, https://github.com/fhgomes/public-conferences-and-cfp-radar, CC BY 4.0
@@ -89,14 +101,20 @@ withdrawn, merged and renamed entries with the reason, the surviving id (`replac
 
 ## Sources and licences
 
-| Source | Licence | Role |
-|---|---|---|
-| cfp-radar | CC BY 4.0 | origin |
-| confs.tech | MIT | origin (notice in `NOTICE.md`) |
-| javaconferences.org | CC0 | origin |
-| developers.events | data CC BY-NC 4.0, code MIT | facts only, `discovered_via` |
-| Calling All Papers, agenda-tech-brasil, dev.events, cfp.watch | not stated | facts only, `discovered_via` |
-| the radar's discovery agent | n/a | — |
+| Source | Where the data comes from | Licence | Role |
+|---|---|---|---|
+| cfp-radar | the radar's own curation, https://apps.fhgomes.com/cfp-radar/ | CC BY 4.0 | origin |
+| confs.tech | https://confs.tech, repo https://github.com/tech-conferences/conference-data | MIT | origin (notice in `NOTICE.md`) |
+| javaconferences.org | https://javaconferences.org, repo https://github.com/javaconferences/javaconferences.github.io | CC0 | origin |
+| developers.events | https://developers.events, repo https://github.com/scraly/developers-conferences-agenda | data CC BY-NC 4.0, code MIT | facts only, `discovered_via` |
+| cfp.ninja | https://cfp.ninja, repo https://github.com/sreday/cfp.ninja | MIT | facts only, `discovered_via` |
+| agenda-tech-brasil | repo https://github.com/agenda-tech-brasil/agenda-tech-brasil | not stated | facts only, `discovered_via` |
+| Calling All Papers | https://callingallpapers.com | not stated | facts only, `discovered_via` |
+| dev.events | https://dev.events | not stated | facts only, `discovered_via` |
+| cfp.watch | https://cfp.watch | not stated | facts only, `discovered_via` |
+| Devoxx & Voxxed Days | https://devoxx.com/events, https://www.devoxxians.com | not stated | facts only, `discovered_via` |
+| GeoNames | https://www.geonames.org (city coordinates in `geo`) | CC BY 4.0 | coordinates only |
+| the radar's discovery agent | official event pages found by search | n/a | — |
 
 Facts (names, dates, places, links) are not copyrightable; no description or tag from a NonCommercial or unlicensed source is ever copied.
 Takedown: open an issue; the source's records or texts leave the next export.
