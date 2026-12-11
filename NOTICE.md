@@ -27,7 +27,12 @@ Events from https://javaconferences.org (CC0 1.0), credited by courtesy.
 
 City coordinates (`geo`) are derived from GeoNames, https://www.geonames.org/, licensed CC BY 4.0.
 
+## cfp.ninja (sreday/cfp.ninja) — MIT
+
+Events seen on https://cfp.ninja (code https://github.com/sreday/cfp.ninja). Only facts are used; entries carry `role: discovered_via`.
+
 ## Other sources
 
-Calling All Papers, agenda-tech-brasil, dev.events and cfp.watch state no usable licence: they are listed as "discovered via",
-facts only.
+Calling All Papers (https://callingallpapers.com), agenda-tech-brasil (https://github.com/agenda-tech-brasil/agenda-tech-brasil),
+dev.events (https://dev.events), cfp.watch (https://cfp.watch) and Devoxx & Voxxed Days (https://devoxx.com/events) state no
+usable licence: they are listed as "discovered via", facts only.
